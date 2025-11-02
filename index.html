@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Caesar Cipher — Interactive</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="container">
+    <h1> Caesar Cipher</h1>
+
+    <section class="controls">
+      <label>
+        <span>Enter your text</span>
+        <textarea id="inputText" placeholder="Type your message here..."></textarea>
+      </label>
+
+      <div class="row">
+        <label class="shift">
+          <span>Shift</span>
+          <input id="shiftNumber" type="number" min="0" max="25" value="3" />
+        </label>
+
+        <label class="slider">
+          <span>Adjust Shift</span>
+          <input id="shiftRange" type="range" min="0" max="25" value="3" />
+        </label>
+
+        <label class="speed">
+          <span>Animation Speed</span>
+          <select id="speed">
+            <option value="60">🐢 Slow</option>
+            <option value="30" selected>⚡ Normal</option>
+            <option value="10">🚀 Fast</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="row toggles">
+        <label class="checkbox">
+          <input id="animateToggle" type="checkbox" checked />
+          Animate letters
+        </label>
+
+        <label class="checkbox">
+          <input id="preserveCase" type="checkbox" checked />
+          Preserve Case
+        </label>
+      </div>
+
+      <div class="actions row">
+        <button id="encryptBtn" class="btn primary">Encrypt</button>
+        <button id="decryptBtn" class="btn secondary">Decrypt</button>
+        <button id="clearBtn" class="btn muted">Clear</button>
+      </div>
+    </section>
+
+    <section class="output">
+      <h2>Result</h2>
+      <div id="result" class="resultBox" aria-live="polite"></div>
+      <div id="animatedPreview" class="preview"></div>
+    </section>
+
+    <footer class="hint">
+      💡 Tip: Only letters are animated. Non-letters remain unchanged.<br>
+      <span class="credit">Created with love by <strong>Eya Ouerheni</strong></span>
+    </footer>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
